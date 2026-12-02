@@ -1,5 +1,77 @@
 # Changelog
 
+## [v4.3.0](https://github.com/ral-facilities/scigateway/tree/v4.3.0) (2026-12-02)
+
+## What's Changed
+
+### Features
+
+* Configure `AllowEncodedSlashes` in Dockerfile to stop Apache from blocking datafile location redirects by @louise-davies in https://github.com/ral-facilities/scigateway/pull/1689
+* Add reset plugin scroll event by @louise-davies in https://github.com/ral-facilities/scigateway/pull/1759
+
+### Dependencies
+
+* Upgrade to vite 8 and vitest 5 and mui 6 by @louise-davies in https://github.com/ral-facilities/scigateway/pull/1688
+* Update dependency express to v5.3.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1692
+* Update codecov/codecov-action digest to 303a32d by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1691
+* Update dependency cypress to v15.21.1 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1656
+* Update actions/checkout digest to d23441a by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1663
+* Update actions/setup-node digest to 2499707 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1667
+* Update actions/checkout action to v6.1.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1668
+* Update httpd:2.4.69-alpine Docker digest to 435f992 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1693
+* Update dependency jwks-rsa to v4.1.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1694
+* Update dependency wait-on to v9.5.1 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1695
+* Update Node.js to v24.22.1 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1696
+* Update vitest monorepo to v5 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1697
+* Update docker/login-action action to v4.6.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1701
+* Update docker/build-push-action action to v7.4.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1700
+* Update docker/metadata-action action to v6.2.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1702
+* Update dependency prettier to v3.9.10 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1698
+* Update dependency typescript-eslint to v8.71.2 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1699
+* Update docker/setup-buildx-action action to v4.4.1 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1703
+* Update quay.io/keycloak/keycloak Docker tag to v26.8.1 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1704
+* Update actions/checkout action to v7 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1706
+* Update Yarn to v4.18.1 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1705
+* Update actions/setup-node action to v7 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1707
+* Update dependency @testing-library/jest-dom to v7 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1708
+* Update dependency concurrently to v10 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1709
+* Update dependency lint-staged to v17 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1710
+* Update dependency start-server-and-test to v3 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1711
+* Update dependency i18next to v26 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1713
+* Update dependency ubuntu to v26 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1714
+* Update richardsimko/update-tag action to v3 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1715
+* Update softprops/action-gh-release action to v3 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1716
+* Update dependency react-i18next to v17 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1717
+* Update dependency cypress to v16 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1712
+* Update dependency typescript-eslint to v8.72.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1719
+* Update httpd:2.4.69-alpine Docker digest to 759a1d9 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1718
+* Update docker/login-action action to v4.7.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1722
+* Update httpd:2.4.69-alpine Docker digest to 070da76 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1726
+* Lock file maintenance by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1727
+* Update Node.js to v24.22.2 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1734
+* Lock file maintenance by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1736
+* Update dependency i18next-http-backend to v4.0.4 [SECURITY] by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1738
+* Update dependency i18next to v26.6.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1739
+* Update httpd Docker tag to v2.4.71 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1743
+* Update dependency i18next to v26.7.2 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1741
+* Update dependency globals to v17.14.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1740
+* Update dependency i18next-browser-languagedetector to v8.3.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1742
+* Update dependency node to v26 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1731
+* Update quay.io/keycloak/keycloak Docker tag to v26.8.2 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1745
+* Update dependency @vitejs/plugin-react to v6.3.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1746
+* Update dependency cypress to v16.3.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1747
+* Update dependency prettier to v3.10.1 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1748
+* Update dependency i18next-http-backend to v4.1.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1749
+* Update dependency typescript-eslint to v8.73.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1750
+* Update docker/login-action action to v4.8.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1751
+* Update vitest monorepo to v5.1.1 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1752
+* Update Yarn to v4.19.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1753
+* Update dependency @testing-library/jest-dom to v8 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1754
+* Update dependency typescript-eslint to v8.74.0 by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1758
+* Update dependency react-router to v7.18.4 [SECURITY] by @renovate[bot] in https://github.com/ral-facilities/scigateway/pull/1762
+
+**Full Changelog**: https://github.com/ral-facilities/scigateway/compare/v4.2.0...v4.3.0
+
 ## [v4.2.0](https://github.com/ral-facilities/scigateway/tree/v4.2.0) (2026-10-13)
 
 ## What's Changed
