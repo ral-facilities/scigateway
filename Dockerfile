@@ -1,7 +1,7 @@
 # Dockerfile to build and serve scigateway
 
 # Build stage
-FROM node:24.21.0-alpine@sha256:ebfe2f90462722a7a4de65e91990e97fe0d401c70e0e762c5b53302f905ec1c1 AS builder
+FROM node:26.13.1-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS builder
 
 WORKDIR /scigateway-build
 
@@ -13,6 +13,8 @@ COPY package.json tsconfig.json yarn.lock .yarnrc.yml ./
 COPY .yarn .yarn
 COPY public public
 
+RUN npm install -g corepack && corepack enable
+
 RUN --mount=type=cache,target=/root/.cache/.yarn/cache \
     set -eux; \
     \
@@ -23,7 +25,7 @@ COPY . .
 RUN yarn build
 
 # Run stage
-FROM httpd:2.4.69-alpine@sha256:3440c39d8d6f54fa9ad2549e5a60c19ddd435faadc29c1ad28aa795f71888889
+FROM httpd:2.4.71-alpine@sha256:32bd0639bcc4917ef1fd9363a1d9dd2dd9c498565118b062a10d51e43a5c3a24
 
 WORKDIR /usr/local/apache2/htdocs
 
@@ -52,6 +54,8 @@ RUN set -eux; \
     echo '<FilesMatch ".(json|html)$">' >> /usr/local/apache2/conf/httpd.conf; \
     echo '    Header set Cache-Control "no-cache"' >> /usr/local/apache2/conf/httpd.conf; \
     echo '</FilesMatch>' >> /usr/local/apache2/conf/httpd.conf; \
+    # Allow encoded slashes - this enables datafile location redirects to work
+    echo 'AllowEncodedSlashes NoDecode' >> /usr/local/apache2/conf/httpd.conf; \
     \
     # Privileged ports are permitted to root only by default. \
     # setcap to bind to privileged ports (80) as non-root. \
