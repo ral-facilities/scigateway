@@ -25,7 +25,7 @@ COPY . .
 RUN yarn build
 
 # Run stage
-FROM httpd:2.4.72-alpine@sha256:e69c8b2d4380e31900c8ddf997d21941db2c05ce5c09a55c427738982a03c8e4
+FROM httpd:2.4.72-alpine@sha256:d56f7c9ec6781bb0b96170115dab2dc88bebfa6e24122594622af19877fc3175
 
 WORKDIR /usr/local/apache2/htdocs
 
