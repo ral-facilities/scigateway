@@ -2485,9 +2485,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cypress@npm:16.5.0":
-  version: 16.5.0
-  resolution: "cypress@npm:16.5.0"
+"cypress@npm:16.6.0":
+  version: 16.6.0
+  resolution: "cypress@npm:16.6.0"
   dependencies:
     "@cypress/request": "npm:^4.0.0"
     "@cypress/xvfb": "npm:^1.2.4"
@@ -2529,7 +2529,7 @@ __metadata:
     yauzl: "npm:^3.3.1"
   bin:
     cypress: bin/cypress
-  checksum: 10/a58a73d88ff763d4fc418c55eaf934e5e42907391174a01801f2e92ecf373cae734bd029273b71930518d225eb6399e1947be056a8e8036f36973998a44c2d6a
+  checksum: 10/3224002356c5143ced27ce801c97ccb6f25a39492e5899f2a00841be6b92550bfd17198792f51b8fffc77c0fd32b3102a40b8fcb6c4ee73d90f6904a268c1a9b
   languageName: node
   linkType: hard
 
@@ -6377,7 +6377,7 @@ __metadata:
     cookie-parser: "npm:~1.4.7"
     cors: "npm:2.8.5"
     cross-env: "npm:10.1.0"
-    cypress: "npm:16.5.0"
+    cypress: "npm:16.6.0"
     eslint: "npm:9.39.3"
     eslint-config-prettier: "npm:^10.1.5"
     eslint-plugin-cypress: "npm:^5.0.0"
